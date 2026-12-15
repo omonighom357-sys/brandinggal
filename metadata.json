@@ -1,0 +1,6 @@
+{
+  "name": "Branding Gal",
+  "description": "Creative branding, premium printing, and customized merchandise solutions for individuals and businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
